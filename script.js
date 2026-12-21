@@ -2,7 +2,6 @@
 
 const STORAGE_KEY = "feedbackFormData";
 const FORM_HASH = "#feedback";
-// Замените YOUR_FORM_ID на ID формы из личного кабинета formcarry.com
 const FORM_URL = "https://formcarry.com/s/Lf5zIoqBCQC";
 const FIELD_NAMES = ["fio", "email", "phone", "organization", "message", "consent"];
 
