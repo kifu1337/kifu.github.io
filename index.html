@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Задание 8. Форма обратной связи</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <h1>Остались вопросы?</h1>
+        <p>Напишите нам, и мы ответим на указанный email.</p>
+        <button type="button" id="open-form" class="button">Написать нам</button>
+        <p id="page-notice" class="notice" role="status"></p>
+    </main>
+
+    <div id="overlay" class="overlay" hidden>
+        <div class="popup" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+            <div class="popup-head">
+                <h2 id="popup-title">Обратная связь</h2>
+                <button type="button" id="close-form" class="close" aria-label="Закрыть форму">&times;</button>
+            </div>
+            <form id="feedback-form">
+                <label for="fio">ФИО</label>
+                <input type="text" id="fio" name="fio" autocomplete="name" required>
+
+                <div class="row">
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <div>
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="\+?[0-9() \-]{6,20}" required>
+                    </div>
+                </div>
+
+                <label for="organization">Организация</label>
+                <input type="text" id="organization" name="organization" autocomplete="organization">
+
+                <label for="message">Сообщение</label>
+                <textarea id="message" name="message" rows="3" required></textarea>
+
+                <label class="check" for="consent">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <span>Согласен с политикой обработки персональных данных</span>
+                </label>
+
+                <button type="submit" id="submit" class="button">Отправить</button>
+                <p id="status" class="notice" role="status"></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
